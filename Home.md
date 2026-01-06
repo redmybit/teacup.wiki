@@ -4,3 +4,4 @@ This wiki exists primarily as a guide and reference to what functions/methods te
 
 ### Important Pages
 Guide
+Reference
