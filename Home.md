@@ -3,5 +3,5 @@
 This wiki exists primarily as a guide and reference to what functions/methods teacup provides.
 
 ### Important Pages
-Guide
-Reference
+- Guide
+- Reference
